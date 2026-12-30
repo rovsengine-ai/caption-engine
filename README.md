@@ -1227,3 +1227,9 @@ src/
 ## Troubleshooting
 
 See [docs/TROUBLESHOOTING.md](docs/TROUBLESHOOTING.md). Start with `npm run doctor`.
+
+## License
+
+[MIT](LICENSE). The bundled Noto fonts are under the
+[SIL Open Font License 1.1](assets/fonts/OFL.txt). Other third-party code is
+credited in [docs/THIRD-PARTY-NOTICES.md](docs/THIRD-PARTY-NOTICES.md).
