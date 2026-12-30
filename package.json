@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "description": "Word-timed captions, Auto Trim and clip finding for Indic + Hinglish video. Vendor-neutral core.",
   "type": "module",
-  "license": "UNLICENSED",
+  "license": "MIT",
   "private": true,
   "engines": {
     "node": ">=20"
